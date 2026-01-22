@@ -243,7 +243,7 @@ def compute_priority(task: dict) -> int:
 class CrazyToDoApp:
     def __init__(self, root: tk.Tk):
         self.root = root
-        self.root.title("✨ CRAZY SMART TO-DO — Harshil Edition ✨")
+        self.root.title("✨ CRAZY SMART TO-DO — AKSHAT'S EDITION ✨")
         self.root.geometry("980x640")
         self.root.minsize(780, 520)
 
